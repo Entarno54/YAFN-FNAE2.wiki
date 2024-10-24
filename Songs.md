@@ -33,6 +33,7 @@ Example of song entry:
 	Voices = _; -- (Optional) Paste voices id here if you published it as a separate soundtrack!!!
 	InstrumentalVolume = 2; -- (Optional) Sets the volume for the instrumental (default: 2)
 	VoiceVolume = 2; -- (Optional) Sets the volume for the voices (default: 2)
+        InstrumentalSpeed = 1; -- (Optional) Sets speed for the instrumental, meant for songs that dont break TOS but roblox AI still sees them as a threat
 	Offset = 0; -- (Optional) Applies an offset to the chart
 	EventOffset = 0; -- (Optional) Applies an offset to the events
 	BFAnimations = _; -- (Optional) Set Boyfriends animation
