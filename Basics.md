@@ -1,4 +1,6 @@
-# Adding song chart
+# Adding songs
+
+## Adding song chart
 
 Add a MOD folder in game.ReplicatedStorage.Modules.Songs
 
@@ -17,7 +19,7 @@ Then you get chart from mod files, usually its in ModFolder\assets\data\SONGNAME
 
 Also make sure there arent any syntax errors! If there are, its gonna show up in output. It can be fixed if you use some online json validator to find the problem.
 
-# Adding music
+## Adding music
 
 Upload music to roblox on [audio dashboard page](https://create.roblox.com/dashboard/creations?groupId=16805209&activeTab=Audio) and then its gonna show up under the file selector. You press "..." and select Copy Asset Id
 ![image](https://github.com/user-attachments/assets/82f6a730-52f8-4855-84c5-07c01db34860)
